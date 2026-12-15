@@ -1,4 +1,3 @@
-
 pipeline {
     agent any
 
@@ -16,7 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\\Users\\yasha\\AppData\\Local\\Programs\\Python\\Python314\\python.exe app.py'
+                bat 'C:\\Users\\yasha\\AppData\\Local\\Programs\\Python\\Python314\\python.exe'
             }
         }
 
